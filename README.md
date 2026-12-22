@@ -42,7 +42,7 @@ pip install dbt-core dbt-duckdb
 ### 1. Clonar e instalar
 
 ```bash
-git clone https://github.com/your-username/dbt-nyc-taxi-analytics
+git clone https://github.com/joaofiorentin1/dbt-nyc-taxi-analytics
 cd dbt-nyc-taxi-analytics
 pip install -r requirements.txt
 dbt deps
