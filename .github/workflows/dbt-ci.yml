@@ -27,6 +27,9 @@ jobs:
       - name: dbt seed
         run: dbt seed
 
+      - name: Load sample raw tables
+        run: python scripts/load_sample_raw.py
+
       - name: dbt run
         run: dbt run
 
