@@ -35,8 +35,8 @@ final as (
         pu.borough                          as pickup_borough,
         pu.zone                             as pickup_zone,
         t.dropoff_location_id,
-        do.borough                          as dropoff_borough,
-        do.zone                             as dropoff_zone,
+        dz.borough                          as dropoff_borough,
+        dz.zone                             as dropoff_zone,
         t.fare_amount,
         t.tip_amount,
         t.tip_percentage,
@@ -45,7 +45,7 @@ final as (
         t.payment_type
     from trips t
     left join zones pu on t.pickup_location_id = pu.location_id
-    left join zones do on t.dropoff_location_id = do.location_id
+    left join zones dz on t.dropoff_location_id = dz.location_id
 )
 
 select * from final
